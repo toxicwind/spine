@@ -1,5 +1,5 @@
 {
-  "name": "Pens-product",
+  "name": "@geode/spine",
   "version": "1.0.0",
   "description": "Pens product package",
   "main": "src/index.ts",
